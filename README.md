@@ -10,12 +10,6 @@
 
 **Giftwise** is a fictional company name created for this educational portfolio project. It is not affiliated with, endorsed by, or representative of any real company. All financial figures, customer counts, and business metrics shown in this project are derived entirely from a public, anonymized transactional dataset and do not reflect any real company's actual performance.
 
-## Acknowledgement
-
-This project follows the structure of Mansi G.'s public tutorial series on SQL, Python, and Power BI. The Giftwise branding and logo, and the country analysis view, are my own additions.
-
----
-
 ## Project Overview
 
 This project simulates a real world analytics engagement for a fictional UK based gifting and home decor ecommerce brand, **Giftwise**. The goal was to take raw, messy transactional data all the way through to a decision ready business intelligence dashboard, using the same workflow a data analyst would follow inside a real company: define the business problem first, clean and validate the data in SQL, build the analytical logic in Python, and deliver the insight through an interactive Power BI report.
