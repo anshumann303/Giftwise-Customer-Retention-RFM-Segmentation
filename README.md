@@ -93,13 +93,16 @@ The business wants to identify its most valuable customers and reduce churn amon
 ## Dashboard Structure & Demo:
 
 **Page 1, Home:** project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
-[Home page](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/Home.png)
+
+![Home page](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/Home.png)
 
 **Page 2, Business Overview:** total customers, total revenue, churn %, and average customer value as headline KPIs, with a revenue/customer toggle, segment breakdowns, and month/quarter/year trend views. Filterable by month, quarter, year, country, segment, and churn status.
-[Business Overview](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/Business_Overview.png)
+
+![Business Overview](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/Business_Overview.png)
 
 **Page 3, RFM Analysis:** a segment performance summary table showing customer count, revenue, and average R/F/M score per segment, average customer value by segment, and churn % trended over time. A toggle switches the page to a country view with a country performance summary and top countries by average customer value.
-[RFM Analysis](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/RFM_Analysis.png)
+
+![RFM Analysis](https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation/blob/main/Snapshots%20of%20Dashboard/RFM_Analysis.png)
 
 ---
 
