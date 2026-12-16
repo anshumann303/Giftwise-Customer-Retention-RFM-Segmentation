@@ -90,13 +90,16 @@ The business wants to identify its most valuable customers and reduce churn amon
 
 ---
 
-## Dashboard Structure
+## Dashboard Structure & Demo:
 
 **Page 1, Home:** project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
+[Home page](screenshots/01_home.png)
 
 **Page 2, Business Overview:** total customers, total revenue, churn %, and average customer value as headline KPIs, with a revenue/customer toggle, segment breakdowns, and month/quarter/year trend views. Filterable by month, quarter, year, country, segment, and churn status.
+[Business Overview](screenshots/02_business_overview.png)
 
 **Page 3, RFM Analysis:** a segment performance summary table showing customer count, revenue, and average R/F/M score per segment, average customer value by segment, and churn % trended over time. A toggle switches the page to a country view with a country performance summary and top countries by average customer value.
+[RFM Analysis](screenshots/03_rfm_analysis.png)
 
 ---
 
@@ -131,3 +134,5 @@ rfm['M_Score'] = pd.qcut(rfm['Monetary'], 5, labels=[1, 2, 3, 4, 5]).astype(int)
 2. Run the SQL scripts in `01_sql` in order to recreate the cleaned `RetailCleaned` table
 3. Export `RetailCleaned` to CSV and run the notebook in `02_python` to generate the segmented dataset
 4. Open the Power BI file in `03_powerbi` and point it to the exported Excel file to refresh
+
+
